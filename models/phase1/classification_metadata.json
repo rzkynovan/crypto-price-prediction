@@ -1,0 +1,24 @@
+{
+  "date_created": "2025-11-29T19:05:53.971450",
+  "data_path": "data/processed/bitcoin_complete_features.csv",
+  "records": 1299,
+  "train_size": 1039,
+  "test_size": 260,
+  "features": 85,
+  "test_accuracy": {
+    "xgboost": 0.35,
+    "random_forest": 0.35384615384615387,
+    "ensemble": 0.35
+  },
+  "cv_scores": {
+    "xgboost_mean": 0.3583815028901734,
+    "xgboost_std": 0.019687151868122997,
+    "random_forest_mean": 0.35953757225433525,
+    "random_forest_std": 0.020485601325629314
+  },
+  "class_distribution": {
+    "SIDEWAYS": 441,
+    "DOWN": 429,
+    "UP": 429
+  }
+}

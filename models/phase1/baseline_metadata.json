@@ -1,0 +1,39 @@
+{
+  "date_run": "2025-11-29 02:33:09",
+  "data_path": "data/processed/bitcoin_complete_features.csv",
+  "n_train": 292,
+  "n_test": 74,
+  "models": {
+    "naive": {
+      "mae": 0.023351408432138808,
+      "rmse": 0.028581287457021622,
+      "r2": -0.7475015606559177,
+      "available": true
+    },
+    "moving_average": {
+      "mae": 0.015372291506404775,
+      "rmse": 0.019831667818417012,
+      "r2": 0.15865818271346666,
+      "window": 7,
+      "available": true
+    },
+    "arima": {
+      "mae": 0.017375901473847592,
+      "rmse": 0.02196989480551315,
+      "r2": -0.03254729060600492,
+      "order": "(1,1,1)",
+      "available": true
+    },
+    "lstm": {
+      "mae": 0.018779324837978627,
+      "rmse": 0.023116880105506773,
+      "r2": -0.0585602671173977,
+      "lookback": 10,
+      "available": true
+    }
+  },
+  "best_model": {
+    "name": "Moving Average",
+    "mae": 0.015372291506404775
+  }
+}

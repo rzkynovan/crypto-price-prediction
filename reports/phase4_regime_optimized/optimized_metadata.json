@@ -1,0 +1,15 @@
+{
+  "regime_strategy": {
+    "total_return": 4438849.583918989,
+    "final_capital": 443894958.3918989,
+    "sharpe_ratio": 1.3554529608149894,
+    "max_drawdown": -4.716256228552993,
+    "win_rate": 66.66666666666666
+  },
+  "buy_hold": {
+    "total_return": 31.295161623292945,
+    "final_capital": 13129.516162329295,
+    "max_drawdown": -98.5141513317827
+  },
+  "excess_return": 4438818.288757365
+}

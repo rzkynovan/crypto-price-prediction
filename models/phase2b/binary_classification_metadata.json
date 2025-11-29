@@ -1,0 +1,49 @@
+{
+  "date_created": "2025-11-29T20:10:57.020750",
+  "data_path": "data/processed/bitcoin_advanced_features.csv",
+  "records": 1299,
+  "train_size": 1039,
+  "test_size": 260,
+  "features": 85,
+  "target": "binary (UP vs DOWN)",
+  "test_performance": {
+    "xgboost": {
+      "accuracy": 0.5307692307692308,
+      "precision": 0.5777777777777777,
+      "recall": 0.20155038759689922,
+      "f1": 0.2988505747126437,
+      "auc": 0.5236996271968756
+    },
+    "random_forest": {
+      "accuracy": 0.49230769230769234,
+      "precision": 0.4117647058823529,
+      "recall": 0.05426356589147287,
+      "f1": 0.0958904109589041,
+      "auc": 0.500207112846914
+    },
+    "logistic_regression": {
+      "accuracy": 0.4846153846153846,
+      "precision": 0.4900398406374502,
+      "recall": 0.9534883720930233,
+      "f1": 0.6473684210526316,
+      "auc": 0.47274986685602693
+    },
+    "ensemble": {
+      "accuracy": 0.4807692307692308,
+      "precision": 0.484375,
+      "recall": 0.7209302325581395,
+      "f1": 0.5794392523364486,
+      "auc": 0.5026332919107639
+    }
+  },
+  "cv_scores": {
+    "xgboost_mean": 0.5040462427745664,
+    "xgboost_std": 0.030013306325426984,
+    "random_forest_mean": 0.4913294797687861,
+    "random_forest_std": 0.04247670074190482,
+    "logistic_regression_mean": 0.49479768786127165,
+    "logistic_regression_std": 0.031149580544063526
+  },
+  "best_model": "XGBoost",
+  "best_accuracy": 0.5307692307692308
+}

@@ -1,0 +1,30 @@
+{
+  "date_fixed": "2025-11-29T19:00:59.961379",
+  "input_file": "data/processed/bitcoin_complete_features.csv",
+  "output_file": "data/processed/bitcoin_complete_features_fixed.csv",
+  "backup_file": "data/processed/bitcoin_complete_features_CORRUPTED_backup.csv",
+  "original_records": 1429,
+  "fixed_records": 1299,
+  "removed_records": 130,
+  "duplicates_removed": 0,
+  "suspicious_prices_removed": 129,
+  "original_stats": {
+    "mean": 171.75151290898094,
+    "std": 772.0586934727818,
+    "min": -98.12144182756624,
+    "max": 5588.001367650577,
+    "extreme_count": 153
+  },
+  "fixed_stats": {
+    "mean": 0.08976379388071778,
+    "std": 2.8280583870694107,
+    "min": -15.974726027617203,
+    "max": 14.541183928864609,
+    "extreme_count": 0
+  },
+  "class_distribution": {
+    "SIDEWAYS": 441,
+    "DOWN": 429,
+    "UP": 429
+  }
+}

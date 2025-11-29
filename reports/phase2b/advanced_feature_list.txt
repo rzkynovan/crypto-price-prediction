@@ -1,0 +1,60 @@
+ADVANCED FEATURES LIST
+================================================================================
+
+Volatility Regime (9 features):
+--------------------------------------------------------------------------------
+  - volatility_5d
+  - volatility_14d
+  - volatility_60d
+  - volatility_percentile
+  - bb_squeeze
+  - bb_squeeze_percentile
+  - volatility_regime
+  - volatility_regime_change
+  - atr_14
+  - atr_percentile
+  - volume_volatility_interaction
+  - rsi_volatility_interaction
+
+Market Microstructure (10 features):
+--------------------------------------------------------------------------------
+  - price_acceleration
+  - volume_acceleration
+  - price_volume_divergence
+  - market_efficiency_ratio
+  - trend_strength
+  - fear_greed_acceleration
+  - sentiment_price_divergence
+  - price_rsi_divergence
+
+Sentiment Momentum (8 features):
+--------------------------------------------------------------------------------
+  - fear_greed_change
+  - fear_greed_momentum_3d
+  - fear_greed_momentum_7d
+  - fear_greed_acceleration
+  - sentiment_regime
+  - sentiment_regime_change
+  - sentiment_price_divergence
+  - sentiment_price_corr_30d
+  - vol_sentiment_interaction
+  - trend_sentiment_interaction
+
+Multi-Timeframe (10 features):
+--------------------------------------------------------------------------------
+  - sma_alignment_7_30
+  - sma_alignment_14_30
+  - sma_7_slope
+  - sma_14_slope
+  - sma_30_slope
+  - momentum_alignment
+  - momentum_strength
+
+Interaction (5 features):
+--------------------------------------------------------------------------------
+  - vol_sentiment_interaction
+  - volume_volatility_interaction
+  - trend_sentiment_interaction
+  - rsi_volatility_interaction
+  - macd_volume_interaction
+

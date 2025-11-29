@@ -1,0 +1,22 @@
+{
+  "date_generated": "2025-11-29 02:35:08",
+  "total_models": 10,
+  "best_regression": {
+    "name": "XGBoost (Baseline)",
+    "mae": 0.00046502173214654297,
+    "r2": 0.9983814361496519
+  },
+  "best_classification": {
+    "name": "Random Forest",
+    "accuracy": 68.91891891891892,
+    "cv_score": 50.416666666666664
+  },
+  "phase_1_complete": true,
+  "recommendations": [
+    "Ensemble best models from classification and regression",
+    "Implement backtesting framework with transaction costs",
+    "Add confidence scoring based on model agreement",
+    "Engineer advanced features (sentiment momentum, volatility regimes)",
+    "Deploy decision support system with FastAPI"
+  ]
+}

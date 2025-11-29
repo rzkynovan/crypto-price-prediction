@@ -1,0 +1,28 @@
+{
+  "total_records": 2855,
+  "date_range": {
+    "start": "2018-02-01 00:00:00",
+    "end": "2025-11-29 00:00:00",
+    "days": 2858
+  },
+  "features": {
+    "fear_greed_value": {
+      "min": 5.0,
+      "max": 95.0,
+      "mean": 47.43677758318739,
+      "std": 21.660924117424077
+    },
+    "fear_greed_classification": {
+      "type": "categorical",
+      "unique_values": 5,
+      "most_common": "Fear"
+    }
+  },
+  "missing_values": {
+    "fear_greed_value": 0,
+    "fear_greed_classification": 0
+  },
+  "variance": {
+    "fear_greed_value": 469.195633620804
+  }
+}

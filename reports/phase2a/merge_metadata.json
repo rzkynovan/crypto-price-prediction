@@ -1,0 +1,27 @@
+{
+  "date_created": "2025-11-29T20:10:49.350682",
+  "records": 1429,
+  "features": 44,
+  "date_range": {
+    "start": "2022-01-01 00:00:00",
+    "end": "2025-11-28 17:07:01",
+    "days": 1429
+  },
+  "target_stats": {
+    "mean": 171.75151290898094,
+    "std": 772.0586934727818,
+    "min": -98.12144182756623,
+    "max": 5588.001367650577
+  },
+  "direction_distribution": {
+    "SIDEWAYS": 485,
+    "DOWN": 472,
+    "UP": 472
+  },
+  "data_sources": {
+    "yahoo_finance": true,
+    "binance": true,
+    "fear_greed": true,
+    "sentiment": true
+  }
+}
